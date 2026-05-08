@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Tabuadas</h2>
+<button onclick="rodar()">Mostrar</button>
+<div id="saida"></div>
+
+<script>
+function rodar() {
+    let N = Number(prompt("Digite N:"));
+    let s = "";
+
+    for (let i = 1; i <= N; i++) {
+        s += "<b>Tabuada " + i + "</b><br>";
+        for (let j = 1; j <= 10; j++) {
+            s += i + " x " + j + " = " + (i*j) + "<br>";
+        }
+        s += "<br>";
+    }
+
+    document.getElementById("saida").innerHTML = s;
+}
+</script>
+</body>
+</html>

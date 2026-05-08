@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>6 Notas válidas</h2>
+<button onclick="rodar()">Calcular</button>
+<div id="saida"></div>
+
+<script>
+function rodar() {
+    let soma = 0;
+
+    for (let i = 1; i <= 6; i++) {
+        let nota = Number(prompt("Nota " + i));
+
+        while (nota < 0 || nota > 10) {
+            nota = Number(prompt("Inválido:"));
+        }
+
+        soma += nota;
+    }
+
+    document.getElementById("saida").innerHTML = soma / 6;
+}
+</script>
+</body>
+</html>

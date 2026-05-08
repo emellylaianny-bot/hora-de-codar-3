@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Decrescente</h2>
+<button onclick="rodar()">Mostrar</button>
+<div id="saida"></div>
+
+<script>
+function rodar() {
+    let s = "";
+    for (let i = 10; i >= 1; i--) {
+        s += i + "<br>";
+    }
+    document.getElementById("saida").innerHTML = s;
+}
+</script>
+</body>
+</html>

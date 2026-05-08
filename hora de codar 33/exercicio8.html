@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>1 até N</h2>
+<button onclick="rodar()">Mostrar</button>
+<div id="saida"></div>
+
+<script>
+function rodar() {
+    let N = Number(prompt("Digite N:"));
+    let s = "";
+
+    for (let i = 1; i <= N; i++) {
+        s += i + "<br>";
+    }
+
+    document.getElementById("saida").innerHTML = s;
+}
+</script>
+</body>
+</html>

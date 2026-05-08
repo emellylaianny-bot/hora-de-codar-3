@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Média de alunos</h2>
+<button onclick="rodar()">Iniciar</button>
+<div id="saida"></div>
+
+<script>
+function rodar() {
+    let cont = "S";
+    let aprovados = 0;
+
+    while (cont.toUpperCase() === "S") {
+        let n1 = Number(prompt("Nota 1:"));
+        let n2 = Number(prompt("Nota 2:"));
+         let n3 = Number(prompt("Nota 1:"));
+        let n4 = Number(prompt("Nota 2:"));
+
+        let media = (n1 + n2 + n3 + n4) / 2;
+
+        if (media >= 9.5) aprovados++;
+
+        cont = prompt("Deseja continuar? (S/N)");
+    }
+
+    document.getElementById("saida").innerHTML = "Aprovados: " + aprovados;
+}
+</script>
+</body>
+</html>

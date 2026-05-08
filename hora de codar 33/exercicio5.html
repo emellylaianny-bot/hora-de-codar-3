@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Média entre dois números</h2>
+<button onclick="rodar()">Calcular</button>
+<div id="saida"></div>
+
+<script>
+function rodar() {
+    let a = Number(prompt("Início:"));
+    let b = Number(prompt("Fim:"));
+
+    let soma = 0, cont = 0;
+    for (let i = a; i <= b; i++) {
+        soma += i;
+        cont++;
+    }
+
+    document.getElementById("saida").innerHTML = soma / cont;
+}
+</script>
+</body>
+</html>

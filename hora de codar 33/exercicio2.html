@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Divisão com validação</h2>
+<button onclick="rodar()">Calcular</button>
+<div id="saida"></div>
+
+<script>
+function rodar() {
+    let v1 = Number(prompt("Valor que deve ser dividido:"));
+    let v2 = Number(prompt("Numero pelo qual deve ser dividido (>0):"));
+
+    while (v2 <= 0) {
+        v2 = Number(prompt("Inválido, digite novamente:"));
+    }
+
+    document.getElementById("saida").innerHTML = v1 / v2;
+}
+</script>
+</body>
+</html>

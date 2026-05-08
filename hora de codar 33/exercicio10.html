@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Intervalo 24-42</h2>
+<button onclick="rodar()">Verificar</button>
+<div id="saida"></div>
+
+<script>
+function rodar() {
+    let dentro = 0, fora = 0;
+
+    for (let i = 1; i <= 10; i++) {
+        let v = Number(prompt("Valor:"));
+
+        if (v >= 24 && v <= 42) dentro++;
+        else fora++;
+    }
+
+    document.getElementById("saida").innerHTML =
+        "Dentro: " + dentro + "<br>Fora: " + fora;
+}
+</script>
+</body>
+</html>
